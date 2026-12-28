@@ -28,7 +28,7 @@ Next.js, TypeScript, Prisma, and PostgreSQL.
 
 ### 🔧 Gaaraazh (private)
 SEO, UI/UX, and WordPress work for a niche spark-plug e-commerce store: keyword architecture,
-category and article systems, technical SEO, and performance optimization.
+category and article systems, technical SEO, and performance optimization. https://gaaraazh.com
 
 ## Stack I work with
 
